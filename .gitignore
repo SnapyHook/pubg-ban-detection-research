@@ -1,0 +1,20 @@
+# Python (analysis scripts / pseudocode helpers)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Lua bytecode artifacts
+*.luac
+
+# Editor / OS metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Captured traffic & local evidence (keep out of public repo)
+*.pcap
+*.pcapng
+*.har
+captures/
